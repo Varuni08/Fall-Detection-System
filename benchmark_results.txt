@@ -1,0 +1,6 @@
+ONNX Export Benchmark Results
+========================================
+Frames tested : 100
+PyTorch FPS   : 7.6
+ONNX FPS      : 2.3
+Speedup       : 0.30x

@@ -1,0 +1,8 @@
+*.mp4
+*.pt
+*.onnx
+fall_alerts.txt
+__pycache__/
+*.pyc
+.venv/
+venv/
